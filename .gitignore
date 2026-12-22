@@ -1,0 +1,10 @@
+__pycache__/
+*.pyc
+.venv/
+venv/
+.ipynb_checkpoints/
+# the fine-tuned AraBERT model is ~500 MB: too big for GitHub, share it via Google Drive (see README)
+models/arabert_d2/
+arabert_d2.zip
+# the full source dataset (download it from Hugging Face, see README)
+data/source_documents.csv
