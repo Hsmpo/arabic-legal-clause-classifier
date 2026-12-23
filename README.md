@@ -58,7 +58,7 @@ was **more labelled data**:
 | `data/` | `m2/m2_labelled_dataset.csv` (298 human labels with the Milestone 2 split and folds), the 3 Milestone 1 label files, `ai_assisted/ai_labelled_clauses.csv` and `contract_documents.csv` (the 293 contracts) |
 | `notebooks/` | `Milestone1_Notebook.ipynb`, `Milestone2_Notebook.ipynb` (as submitted) and `Final_Delivery_Notebook.ipynb` |
 | `examples/` | Two test contracts written by the team (a lease and a software contract), not from the dataset |
-| `docs/` | Combined report (PDF) and project explanation video |
+| `docs/` | Combined report (PDF), project explanation video (English) and an animated Arabic version with Egyptian narration |
 
 ## Run the app
 
